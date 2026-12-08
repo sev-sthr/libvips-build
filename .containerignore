@@ -1,0 +1,5 @@
+*
+!patches
+!patches/**
+!LICENSE
+!THIRD-PARTY-NOTICES.md
