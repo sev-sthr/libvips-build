@@ -1,0 +1,40 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [
+  "cffi>=1",
+  "pkgconfig>=1.5",
+  "pyvips>=3.2",
+  "setuptools>=77",
+]
+
+[project]
+name = "libvips-build"
+version = "8.19.0"
+description = "Binary distribution of libvips with jpegli and HEIC read support for pyvips"
+license = "MIT AND LGPL-3.0-or-later"
+license-files = [
+  "LICENSE",
+  "THIRD-PARTY-NOTICES.md",
+]
+requires-python = ">=3.13"
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
+]
+dependencies = [
+  "cffi>=1",
+]
+
+[dependency-groups]
+build = [
+  "auditwheel; sys_platform=='linux'",
+  "build",
+  "patchelf; sys_platform=='linux'",
+]
+
+[tool.setuptools]
+py-modules = []
+packages = []
+include-package-data = false
